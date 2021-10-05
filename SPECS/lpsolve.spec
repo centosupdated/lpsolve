@@ -1,7 +1,7 @@
 Name:      lpsolve
 Summary:   A Mixed Integer Linear Programming (MILP) solver
 Version:   5.5.2.0
-Release:   20%{?dist}
+Release:   21%{?dist}
 Source:    http://downloads.sourceforge.net/lpsolve/lp_solve_%{version}_source.tar.gz
 Group:     System Environment/Libraries
 URL:       http://sourceforge.net/projects/lpsolve
@@ -60,6 +60,9 @@ install -p -m 644 \
 %{_includedir}/lpsolve
 
 %changelog
+* Wed Jun 30 2021 Caolán McNamara <caolanm@redhat.com> - 5.5.2.0-21
+- Resolves: rhbz#1975269 bump n-v-r
+
 * Mon Feb 26 2018 Caolán McNamara <caolanm@redhat.com> - 5.5.2.0-20
 - Related: rhbz#1548689 ... and LDFLAGS
 
